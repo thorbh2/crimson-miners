@@ -3,3 +3,4 @@
 - 2025-09-11: add whitelist merkle verification
 - 2025-09-12: fix nonce handling in mint
 - 2025-09-12: fix mint logic edge case
+- 2025-09-22: add opensea metadata fields
