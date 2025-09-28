@@ -6,3 +6,4 @@
 - 2025-09-22: add opensea metadata fields
 - 2025-09-26: fix royalty calculation
 - 2025-09-26: add tests for the allowlist
+- 2025-09-28: add tests for the allowlist
