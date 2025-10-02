@@ -10,3 +10,4 @@
 - 2025-09-28: add opensea metadata fields
 - 2025-09-30: configure hardhat network
 - 2025-10-01: add pinata upload helper
+- 2025-10-02: add initial project scaffold
